@@ -1,0 +1,22 @@
+div{
+    background-color: black;
+    color: white;
+}
+
+h2{
+    background-color: rgb(185, 185, 185);
+    color: black;
+}
+.OK{
+    background-color: rgb(185, 185, 185);
+}
+.kk{
+    background-color: rgb(219, 219, 200);
+}
+
+hr{
+    height: 5px;
+}
+.text-header{
+    text-align: center;
+}
